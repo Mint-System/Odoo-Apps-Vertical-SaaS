@@ -4,8 +4,8 @@ import hashlib
 ## Link Generation
 def get_download_links(v, lnum, eshort, dtoken, lkey):
     if v == 2018:
-        download_link = f"https://www.ocad.com/OCAD2018/OCAD_2018_Setup.php?e={eshort}&l={lnum}&v={v}&d={dtoken}"
-        update_link = f"https://www.ocad.com/OCAD2018/OCAD_2018_Update.php?e={eshort}&l={lnum}&v={v}&c={lkey}"
+        download_link = f"https://dwn.ocad.com/OCAD2018/OCAD_2018_Setup.php?e={eshort}&l={lnum}&v={v}&d={dtoken}"
+        update_link = f"https://dwn.ocad.com/OCAD2018/OCAD_2018_Update.php?e={eshort}&l={lnum}&v={v}&c={lkey}"
     elif v == 12:
         download_link = f"https://www.ocad.com/dwn/o12.php?e={eshort}&l={lnum}&d={dtoken}"
         update_link = f"https://www.ocad.com/OCAD12/OCAD12{eshort}_ServiceUpdate.php?l={lnum}&v={v}&c={lkey}"
